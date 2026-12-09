@@ -57,8 +57,8 @@ void sol(int n, int m){
 }
 
 signed main(){
-    // ios::sync_with_stdio(false);
-    // cin.tie(0);
+    ios::sync_with_stdio(false);
+    cin.tie(0);
     
     int n, m;
     while(cin >> n >> m) sol(n, m);
